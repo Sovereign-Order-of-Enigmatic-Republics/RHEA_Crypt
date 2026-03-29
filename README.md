@@ -5,7 +5,7 @@
 # RHEA_Crypt
 Lorenz Fingerprint Sealed File Encryption
 
-# 🛡️ RHEA_Crypt v5.1.6 — GUI Edition
+# 🛡️ RHEA_Crypt v5.1.6 — GUI Edition = NOT PRODUCTION VERSION / NOT PRODUCTION READY
 
 RHEA_Crypt is a hardened, entropy-driven, glyph-integrated encryption and decryption utility powered by the RHEA-UCM (Recursive Homeostatic Evolutionary Algorithm — Universal Cell Model) framework.
 
